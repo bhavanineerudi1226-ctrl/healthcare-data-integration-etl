@@ -1,0 +1,3 @@
+claim_id,patient_id,provider_id,service_date,amount,status
+CLM1004,PAT004,PRV12,,89.99,denied
+CLM1005,PAT005,PRV13,2026-01-09,-15.0,approved
